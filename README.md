@@ -1,4 +1,4 @@
-<p><img src="assets/header.svg" width="100%" alt="Kumail Alajmi, cybersecurity and infrastructure, Muscat, Oman" /></p>
+<p><img src="header.svg" width="100%" alt="Kumail Alajmi, cybersecurity and infrastructure, Muscat, Oman" /></p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/kumail-alajmi-0170833a3"><img src="https://img.shields.io/badge/LinkedIn-1f4e8c?style=for-the-badge" alt="LinkedIn" /></a>
